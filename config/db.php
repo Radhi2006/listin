@@ -9,10 +9,10 @@ declare(strict_types=1);
 $APP_DEBUG = false; // ubah true kalau mau lihat detail error (sementara saja)
 
 // === Kredensial InfinityFree (WAJIB kamu isi) ===
-$DB_HOST = "sql112.infinityfree.com";        // contoh: sql208.epizy.com
-$DB_NAME = "if0_40686863_db_listin";     // contoh: epiz_12345678_listin
-$DB_USER = "if0_40686863";            // contoh: epiz_12345678
-$DB_PASS = "uaUHjBz7KcDTy";     // password dari InfinityFree
+$DB_HOST = "host";        // contoh: sql208.epizy.com
+$DB_NAME = "name";     // contoh: epiz_12345678_listin
+$DB_USER = "user";            // contoh: epiz_12345678
+$DB_PASS = "password";     // password dari InfinityFree
 
 // (Opsional) support env var kalau kamu pakai
 $DB_HOST = getenv('LISTIN_DB_HOST') ?: $DB_HOST;
@@ -59,3 +59,4 @@ CREATE TABLE IF NOT EXISTS users (
   created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 ");
+
